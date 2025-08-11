@@ -1,0 +1,127 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Design System/Introduction" />
+
+# Design System
+
+Welcome to our comprehensive design system built for multi-framework support. This design system provides a unified set of components that work seamlessly across React, Vue, Angular, and other frameworks.
+
+## Architecture
+
+Our design system follows a monorepo architecture with the following packages:
+
+### 📦 `@designsystem/core`
+The foundation of our design system containing:
+- **Design Tokens**: Colors, typography, spacing, shadows, and other design primitives
+- **Component Styles**: Framework-agnostic styling logic
+- **TypeScript Types**: Shared type definitions
+
+### ⚛️ `@designsystem/react`
+React-specific implementations of our components using the core design tokens and styles.
+
+### 🟢 `@designsystem/vue`
+Vue 3 implementations of our components with the same design tokens and styles.
+
+### 🅰️ `@designsystem/angular` (Coming Soon)
+Angular implementations following the same patterns.
+
+## Key Features
+
+### 🎨 **Consistent Design**
+All components share the same design tokens, ensuring visual consistency across frameworks and applications.
+
+### 🔧 **Framework Agnostic Core**
+The core package contains pure JavaScript/TypeScript with no framework dependencies, making it easy to implement in any framework.
+
+### 📱 **Responsive Design**
+All components are built with responsive design principles and work seamlessly across device sizes.
+
+### ♿ **Accessibility First**
+Components follow WCAG guidelines and include proper ARIA attributes and keyboard navigation.
+
+### 🎭 **Theming Support**
+Easy customization through design tokens that can be overridden for different themes.
+
+## Getting Started
+
+### Installation
+
+```bash
+# For React projects
+npm install @designsystem/react
+
+# For Vue projects  
+npm install @designsystem/vue
+
+# For custom implementations
+npm install @designsystem/core
+```
+
+### Usage
+
+```tsx
+// React
+import { Button, Card } from '@designsystem/react';
+
+function App() {
+  return (
+    <Card title="Welcome">
+      <p>Hello from our design system!</p>
+      <Button variant="primary" onClick={() => alert('Clicked!')}>
+        Get Started
+      </Button>
+    </Card>
+  );
+}
+```
+
+```vue
+<!-- Vue -->
+<template>
+  <Card title="Welcome">
+    <p>Hello from our design system!</p>
+    <Button variant="primary" @click="handleClick">
+      Get Started
+    </Button>
+  </Card>
+</template>
+
+<script setup>
+import { Button, Card } from '@designsystem/vue';
+
+const handleClick = () => {
+  alert('Clicked!');
+};
+</script>
+```
+
+## Design Tokens
+
+Our design system is built on a comprehensive set of design tokens:
+
+- **Colors**: Primary, secondary, success, warning, error palettes with multiple shades
+- **Typography**: Font families, sizes, weights optimized for readability
+- **Spacing**: Consistent spacing scale based on 8px grid
+- **Shadows**: Layered shadow system for depth and hierarchy
+- **Border Radius**: Consistent corner radius values
+
+## Components
+
+### Button
+Versatile button component with multiple variants (`primary`, `secondary`, `outline`) and sizes (`sm`, `md`, `lg`).
+
+### Card
+Flexible container component with optional titles and different visual treatments (`elevated`, `flat`).
+
+More components coming soon!
+
+## Development
+
+This Storybook serves as both documentation and a development environment for our design system components. Each component includes:
+
+- **Interactive controls** to test different props
+- **Multiple stories** showing various use cases
+- **Documentation** with usage examples
+- **Code snippets** for easy implementation
+
+Browse the components in the sidebar to explore our design system!
